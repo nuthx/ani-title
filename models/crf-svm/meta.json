@@ -1,0 +1,19 @@
+{
+  "id": "crf-svm",
+  "name": "CRF + Linear SVM",
+  "label": "CRF + 线性 SVM",
+  "description": "两阶段：CRF 切分标题边界，字符 TF-IDF + 线性 SVM 识别语言",
+  "type": "two-stage-crf",
+  "files": {
+    "crf": "boundary.crfsuite",
+    "language": "language.json"
+  },
+  "metrics": {
+    "rows": 1000,
+    "exact": 658,
+    "boundaries": 707,
+    "hits": 1006,
+    "total": 2770,
+    "typed_f1": 0.7263537906137184
+  }
+}

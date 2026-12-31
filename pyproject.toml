@@ -1,0 +1,12 @@
+[project]
+name = "title-training"
+version = "0.1.0"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+  "python-crfsuite>=0.9.11",
+  "scikit-learn>=1.10",
+  "onnxruntime>=1.20",
+  "tokenizers>=0.20,<1",
+  "torch>=2.5",
+  "bgm-tagger>=0.0.1",
+]

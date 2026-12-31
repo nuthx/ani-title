@@ -1,0 +1,18 @@
+{
+  "id": "joint",
+  "name": "Joint CRF",
+  "label": "联合 CRF",
+  "description": "单阶段联合 BIO CRF，一步完成标题切分与语言识别",
+  "type": "joint-crf",
+  "files": {
+    "crf": "model.crfsuite"
+  },
+  "metrics": {
+    "rows": 1000,
+    "exact": 716,
+    "boundaries": 750,
+    "hits": 1093,
+    "total": 2777,
+    "typed_f1": 0.7871804105149441
+  }
+}

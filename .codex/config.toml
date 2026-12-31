@@ -1,0 +1,3 @@
+[mcp_servers.ani-title]
+command = "node"
+args = ["/Users/akko/Developer/personal/ani-title/mcp/server.js"]
